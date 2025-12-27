@@ -1,0 +1,86 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+               "SF Pro Display", "Inter", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  background: #fff;
+  color: #111;
+}
+
+/* Layout */
+
+.container {
+  max-width: 640px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+/* Typography */
+
+h1 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 16px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Form elements */
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  font-family: inherit;
+  font-size: 15px;
+  height: 40px;
+  box-sizing: border-box;
+}
+
+
+/* Primary action */
+
+.primary {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 12px 18px;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* Result card */
+
+.card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin: 24px 0;
+}
+
+/* Secondary text */
+
+.note {
+  font-size: 14px;
+  color: #555;
+}
